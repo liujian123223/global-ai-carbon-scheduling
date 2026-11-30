@@ -12,10 +12,10 @@ TASKS=()
 
 usage() {
     cat <<'EOF'
-Usage: bash scripts/run_experiments.sh [主实验|补充实验] [OPTIONS]
+Usage: bash scripts/run_experiments.sh [main|supplementary] [OPTIONS]
 
-  主实验    180组主实验 / All 180 primary configurations
-  补充实验  全部补充实验 / All original and revision supplementary experiments
+  main           All 180 primary configurations
+  supplementary  All original and revision supplementary experiments
 
 Options:
   --list / --help    Show this menu without running anything
@@ -25,7 +25,7 @@ Options:
   --out-root PATH   Parent output directory (default: project/results)
 
 Choose exactly one option. No selection opens this two-option menu.
-补充实验 runs all nine supplementary groups sequentially and stops on failure.
+supplementary runs all nine supplementary groups sequentially and stops on failure.
 Input preparation is separate. Experiment settings are unchanged.
 
 Input environment (paths can be outside this repository):
@@ -68,20 +68,20 @@ if [[ "$OUTPUT_ROOT" != /* && ! "$OUTPUT_ROOT" =~ ^[A-Za-z]:[/\\] ]]; then
 fi
 
 if ((${#SELECTORS[@]} == 0)); then
-    [[ -t 0 ]] || fail '请选择 主实验 或 补充实验；使用 --list 查看说明'
+    [[ -t 0 ]] || fail 'Choose main or supplementary; use --list for details'
     usage
-    printf '\n请输入 主实验 或 补充实验（q退出）: '
+    printf '\nSelect main or supplementary (q to quit): '
     read -r selection || exit 0
     [[ "$selection" != q && "$selection" != Q ]] || exit 0
     [[ -n "$selection" ]] || exit 0
     SELECTORS=("$selection")
 fi
 
-((${#SELECTORS[@]} == 1)) || fail '请选择一项：主实验 或 补充实验'
+((${#SELECTORS[@]} == 1)) || fail 'Choose exactly one option: main or supplementary'
 case "${SELECTORS[0]}" in
-    主实验) TASKS=(main) ;;
-    补充实验) TASKS=(foundation alpha-beta one-gbps country-accounting 1 2 3 4 5) ;;
-    *) fail '仅支持：主实验 或 补充实验' ;;
+    main) TASKS=(main) ;;
+    supplementary) TASKS=(foundation alpha-beta one-gbps country-accounting 1 2 3 4 5) ;;
+    *) fail 'Supported selections: main or supplementary' ;;
 esac
 
 for task in "${TASKS[@]}"; do
