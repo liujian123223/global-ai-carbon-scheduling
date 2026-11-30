@@ -1,0 +1,32 @@
+{
+  "source": "IEA (2025), Energy and AI",
+  "report_url": "https://iea.blob.core.windows.net/assets/b3a8b37f-32d1-4873-9eca-31cec5895264/EnergyandAI.pdf",
+  "pue_location": "Table A.3, printed page 259; Data_annex_Energy_and_AI.xlsx, Regional Data!B31:G39",
+  "grouping_location": "Annex B, Regional and country groupings, printed pages 270-272",
+  "year": 2030,
+  "base_regional_pue": {
+    "North America": 1.24,
+    "Europe": 1.29,
+    "Asia Pacific": 1.35,
+    "Central and South America": 1.50,
+    "Africa": 1.59,
+    "Middle East": 1.70
+  },
+  "countries_by_region": {
+    "North America": ["USA", "Canada"],
+    "Europe": ["Belgium", "France", "Germany", "Ireland", "Italy", "Netherlands", "Norway", "Poland", "Spain", "Sweden", "United_Kingdom", "Switzerland", "Israel"],
+    "Asia Pacific": ["China", "Japan", "India", "Singapore", "South_Korea", "Australia"],
+    "Central and South America": ["Brazil"],
+    "Africa": ["South_Africa"],
+    "Middle East": ["UAE"]
+  },
+  "demand_scenario": "Base",
+  "regional_pathway_rule": "Use the directly reported IEA 2030 Base regional PUE; no non-Base extension is permitted",
+  "notes": [
+    "Use one PUE per region: USA and Canada both receive North America 1.24 in Base, not the separately reported USA 1.23.",
+    "Israel follows the report's Europe statistical grouping; UAE follows Middle East. This mapping does not alter governance permissions.",
+    "China receives Asia Pacific 1.35, identical to its separately reported 2030 Base value.",
+    "CP/NDC/NZ are electricity-carbon scenarios and do not change the IEA Base PUE vector.",
+    "No DCM facility-level commercial data are bundled."
+  ]
+}
