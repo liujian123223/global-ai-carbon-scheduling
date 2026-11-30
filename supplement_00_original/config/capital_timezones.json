@@ -1,0 +1,33 @@
+{
+  "schema_version": 1,
+  "protocol": "capital_standard_local_midnight_8760_circular_overlap_v1",
+  "annual_hours": 8760,
+  "daylight_saving": false,
+  "trace_hour_zero": "assumed_local_standard_midnight_not_verified_original_trace_timezone",
+  "countries": [
+    {"country": "USA", "capital": "Washington, DC", "utc_offset_hours": -5},
+    {"country": "China", "capital": "Beijing", "utc_offset_hours": 8},
+    {"country": "Japan", "capital": "Tokyo", "utc_offset_hours": 9},
+    {"country": "France", "capital": "Paris", "utc_offset_hours": 1},
+    {"country": "India", "capital": "New Delhi", "utc_offset_hours": 5.5},
+    {"country": "Singapore", "capital": "Singapore", "utc_offset_hours": 8},
+    {"country": "Canada", "capital": "Ottawa", "utc_offset_hours": -5},
+    {"country": "Germany", "capital": "Berlin", "utc_offset_hours": 1},
+    {"country": "United_Kingdom", "capital": "London", "utc_offset_hours": 0},
+    {"country": "Australia", "capital": "Canberra", "utc_offset_hours": 10},
+    {"country": "Italy", "capital": "Rome", "utc_offset_hours": 1},
+    {"country": "South_Korea", "capital": "Seoul", "utc_offset_hours": 9},
+    {"country": "South_Africa", "capital": "Pretoria (administrative)", "utc_offset_hours": 2},
+    {"country": "Ireland", "capital": "Dublin", "utc_offset_hours": 0},
+    {"country": "UAE", "capital": "Abu Dhabi", "utc_offset_hours": 4},
+    {"country": "Brazil", "capital": "Brasilia", "utc_offset_hours": -3},
+    {"country": "Israel", "capital": "Jerusalem", "utc_offset_hours": 2},
+    {"country": "Netherlands", "capital": "Amsterdam", "utc_offset_hours": 1},
+    {"country": "Spain", "capital": "Madrid", "utc_offset_hours": 1},
+    {"country": "Sweden", "capital": "Stockholm", "utc_offset_hours": 1},
+    {"country": "Belgium", "capital": "Brussels", "utc_offset_hours": 1},
+    {"country": "Norway", "capital": "Oslo", "utc_offset_hours": 1},
+    {"country": "Poland", "capital": "Warsaw", "utc_offset_hours": 1},
+    {"country": "Switzerland", "capital": "Bern (federal city)", "utc_offset_hours": 1}
+  ]
+}
